@@ -1,0 +1,31 @@
+[package]
+name = "email-validation-axum"
+version = "1.0.1"
+edition = "2021"
+rust-version = "1.88"
+description = "Checks an email field of an axum request with the email-validation.org API."
+homepage = "https://email-validation.org/docs/guides/axum/"
+repository = "https://github.com/email-validation-dev/email-validation-axum"
+documentation = "https://docs.rs/email-validation-axum"
+keywords = ["email", "validation", "verification", "axum", "api"]
+categories = ["web-programming", "email"]
+readme = "README.md"
+license = "MIT"
+include = ["src/**/*.rs", "Cargo.toml", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[lib]
+name = "email_validation_axum"
+path = "src/lib.rs"
+
+[dependencies]
+# Our official Rust SDK (its default transport: reqwest with rustls, redirects never followed).
+email-validation-sdk = "1.2.0"
+axum = { version = "0.8", default-features = false, features = ["json", "form"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1.0.157"
+
+[dev-dependencies]
+# the loopback stand-in of our API is an axum server
+axum = { version = "0.8", default-features = false, features = ["json", "form", "tokio", "http1"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time", "test-util"] }
+tower = { version = "0.5", default-features = false, features = ["util"] }
