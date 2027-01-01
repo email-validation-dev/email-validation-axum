@@ -1,6 +1,6 @@
 [package]
 name = "email-validation-axum"
-version = "1.0.1"
+version = "1.0.3"
 edition = "2021"
 rust-version = "1.88"
 description = "Checks an email field of an axum request with the email-validation.org API."
@@ -19,7 +19,7 @@ path = "src/lib.rs"
 
 [dependencies]
 # Our official Rust SDK (its default transport: reqwest with rustls, redirects never followed).
-email-validation-sdk = "1.2.0"
+email-validation-sdk = "1.2.2"
 axum = { version = "0.8", default-features = false, features = ["json", "form"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1.0.157"

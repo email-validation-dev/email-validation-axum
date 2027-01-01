@@ -10,7 +10,7 @@ credits or rate limited, the request goes on** (fail open), and the handler can 
 async fn signup(body: CheckedJson<Signup>) -> StatusCode { /* body.data, body.outcome */ }
 ```
 
-It calls our API through our official Rust SDK (`email-validation-sdk` 1.2.0, from crates.io), one request per
+It calls our API through our official Rust SDK (`email-validation-sdk` 1.2.2, from crates.io), one request per
 address, no retries.
 The crate needs Rust 1.88 or later (the Rust SDK's own minimum). Not yet tried in a real production app.
 

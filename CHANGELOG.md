@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.3] - 2027-01-01
+
+- Security fixes. Please update to 1.0.3.
+- It takes our Rust SDK 1.2.2 from crates.io (`email-validation-sdk`), which was 1.2.1 before.
+
+## [1.0.2] - 2026-12-30
+
+- It takes our Rust SDK 1.2.1 from crates.io (`email-validation-sdk`), which was 1.2.0 before. This crate's code is
+  unchanged.
+
 ## [1.0.1] - 2026-12-28
 
 - It takes our Rust SDK 1.2.0 from crates.io (`email-validation-sdk`), which was 1.1.0 before.
